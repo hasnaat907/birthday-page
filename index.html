@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday IQRAN ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }.container {
+  max-width: 500px;
+  padding: 20px;
+}
+
+h1 { font-size: 2.2em; }
+p { font-size: 1.2em; }
+
+.btn {
+  padding: 12px 22px;
+  font-size: 1.1em;
+  line-height:1.6;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+#yes { background: #28a745; color: white; }
+#no {
+  background: #dc3545;
+  color: white;
+  position: absolute;
+}
+
+#message { margin-top: 20px; }
+
+.hearts {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  top: 0;
+  left: 0;
+}
+
+.heart {
+  position: absolute;
+  font-size: 20px;
+  animation: float 5s linear infinite;
+}
+
+@keyframes float {
+  from { transform: translateY(100vh); opacity: 1; }
+  to { transform: translateY(-10vh); opacity: 0; }
+}
+
+  </style>
+</head>
+<body><div class="container" id="main">
+  <h1>Happy Birthday IQRAN 🎂🎉❤️</h1>  <p>
+    Heeeyyy IQRAN 😭💖🎉🎂✨🔥💫💞💘💓💕💗💝💋💌😩❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️
+Today is YOUR dayyy 🥺🎂🎉✨💖💖💖💖💖💖💖💖💖💖💖💖 and I just wanna say you’re literally one of the most amazing people ever 😭💖💫🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
+Like fr fr 😭💘💘💘💘💘💘💘💘💘💘 you got that smile that can fix bad days instantly 😩💞✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨
+your vibe?? unmatched 😤🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 your energy?? 1000/10 💯💫💖💖💖💖💖💖💖💖💖💖💖💖I hope today gives you everything you deserve 🎂🎉💝✨💖💞💞💞💞💞💞💞💞💞💞 happiness 😄💫 laughter 😂💖 peace 🕊️💗 and ALL the good vibes 😩🔥💞💞💞💞💞💞💞💞💞💞
+
+And listen 😤❤️ today you are officially allowed to be extra 😌✨💅💅💅💅💅💅 eat too much cake 🎂😋😋😋😋😋 laugh too loud 😂💥💥💥💥💥 and just be YOU 💖🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
+
+But wait 😏😏😏😏😏😏😏 before anything… let me say this properly 😭💖💖💖💖💖💖💖💖💖💖
+
+You are special… like REALLY special 😭💫✨💞💘💘💘💘💘💘💘💘💘💘 Not the normal type… like the kind of special that stays in someone’s mind 😩💖💖💖💖💖💖💖💖💖💖 The kind of person that makes random days feel better 😭💞💞💞💞💞💞💞💞💞💞 The kind of smile that just hits different 😩💘💘💘💘💘💘💘💘💘💘
+
+And honestly 😭💖💖💖💖💖💖💖💖💖💖 I’m just really glad you exist 😩💞💞💞💞💞💞💞💞💞💞 Like imagine a world without you?? nahhh 😤🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 not possible ❌❌❌❌❌❌
+
+So yeah… today is YOUR day 😌✨💖💖💖💖💖💖💖💖💖💖 and you better enjoy every second of it 😤🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉
+
+okay but first… answer this important question 😏👇
+
+  </p>  <p><b>Are you the cutest birthday girl ever? 😏💖✨</b></p><button id="yes" class="btn">YES OBVIOUSLY 😌💖</button> <button id="no" class="btn">umm... no 🙄</button>
+
+  <div id="message"></div>
+</div><div class="hearts" id="hearts"></div><audio id="music" src="resentment.mp3"></audio>
+
+<script>
+const yesBtn = document.getElementById('yes');
+const noBtn = document.getElementById('no');
+const message = document.getElementById('message');
+const music = document.getElementById('music');
+const heartsContainer = document.getElementById('hearts');
+
+let noCount = 0;
+
+noBtn.addEventListener('mouseover', () => {
+  const x = Math.random() * (window.innerWidth - 100);
+  const y = Math.random() * (window.innerHeight - 50);
+  noBtn.style.left = x + 'px';
+  noBtn.style.top = y + 'px';
+
+  noCount++;
+
+  if (noCount > 1) message.innerText = "ehhh don't do that 😭👉👈";
+  if (noCount > 3) message.innerText = "pretty pleaseeee 🥺💖✨";
+  if (noCount > 5) message.innerText = "stop running 😭💔 just press YES 😩💞";
+  if (noCount > 7) message.innerText = "IQRANNNN 😭🔥 you're too cute for this 😩💘";
+});
+
+function createHearts() {
+  for (let i = 0; i < 30; i++) {
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    heart.innerText = '❤️';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (Math.random() * 3 + 2) + 's';
+    heartsContainer.appendChild(heart);
+  }
+}
+
+yesBtn.addEventListener('click', () => {
+  document.getElementById('main').innerHTML = `
+    <h1>I KNEW IT 😌💖🎉</h1>
+    <p>
+      IQRAN 😭❤️💫✨🔥💖💞💘💝💗💓💕💌💋😩🎂🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉
+since you came into my life everything just feels better 😭💖✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨
+like you brought this soft happiness I didn’t even know I needed 😩💞💫💫💫💫💫💫💫💫💫💫💫💫💫💫
+
+you deserve the world 🌍💖💖💖💖💖💖💖💖💖💖 and even that feels too small for you 😭✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨✨
+I hope this year gives you wins after wins 🏆🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥 happiness every day 😄💞💞💞💞💞💞💞💞💞💞
+and moments that make you smile randomly 😩💖💫💫💫💫💫💫💫💫💫💫
+
+keep being YOU 😌✨✨✨✨✨✨✨✨✨✨ because that’s already perfect 💯💖🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
+and waittt 😭💖✨ IQRANNNNN listen carefully because this part is important 🥺💞💫🔥
+You don’t even realize how much you mean 😩❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️
+like fr fr 😭💘💫 every little thing about you just hits different 😤✨💖
+your laugh 😂💞 your smile 😭💗 your energy ⚡💖 your presence 😩💫
+everything just feels warmer when you’re around 🥺🔥💞💘💝💓💖💗💫
+and honestly 😭❤️ I hope you never forget this…
+you are valued 💯💖 you are appreciated 😭💞 you are loved 🥺💘
+like REALLY loved 😤❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️
+I just wanna see you happy 😭💖✨
+smiling like nothing in the world can touch you 😩💫💘
+laughing freely 😂💞 living your best life 🌍🔥💖
+and if there’s ever a day you feel low 🥺💔
+just remember this message 💌💖
+you’ve got someone here who believes in you always 😭❤️💫✨
+stay amazing 😤💖 stay beautiful 🥺💘 stay YOU 💯🔥💞
+because that’s more than enough 😭❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️
+HAPPY BIRTHDAY AGAIN IQRANNN 🎂🎉💖💫💞🔥✨
+you deserve the world 🌍❤️ and I mean that fr 😭💘💯
+HAPPY BIRTHDAY AGAINNN 🎂🎉💝💖💞🔥✨✨✨✨✨✨✨✨✨✨
+    </p>
+  `;
+
+  music.play();
+  createHearts();
+});
+</script></body>
+</html>
